@@ -45,11 +45,11 @@ const Abdul Ahad Ejaz = {
 };
 ```
 
-<em>✏️ A sentence about you and what you do.</em>
+<em>I'm Abdul Ahad Ejaz, a web developer who builds fast, clean websites with JavaScript, TypeScript and HTML.</em>
 
-<em>✏️ A sentence about you and what you do.</em>
+<em>I use AI automation to take repetitive work off people's plates, connecting tools and chatbots so things run on their own.</em>
 
-<em>✏️ A sentence about you and what you do.</em>
+<em>I also build ethical hacking tools, learning how systems get attacked so I can help defend them.</em>
 
 > nobody owns a fox.
 

@@ -8,6 +8,10 @@
 
 <br/>
 
+<img src="./profile-card.svg" width="100%" alt="Abdul Ahad Ejaz profile card" />
+
+<br/><br/>
+
 <a href="https://x.com/your-handle"><img src="https://img.shields.io/badge/X-07050C?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://github.com/gamerskeleton15"><img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://heyyappa.com"><img src="https://img.shields.io/badge/Yappa-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa" /></a>

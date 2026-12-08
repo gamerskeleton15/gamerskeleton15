@@ -30,9 +30,9 @@
 ```typescript
 const Abdul Ahad Ejaz = {
   github: "@gamerskeleton15",
-  role: "✏️ your role",
+  role: "Web developer",
   aka: "Mewtwo, Tech Angel, Famous Baddie, Emily",
-  currently: "✏️ your currently",
+  currently: "building websites and AI automations, learning ethical hacking",
   interests: [
     "Consumer Technology",
     "AI & Creative Technology",
@@ -73,7 +73,7 @@ const Abdul Ahad Ejaz = {
 
 <br/><br/>
 
-<em>✏️ The tools you reach for, in a sentence.</em>
+<em>JavaScript, TypeScript and HTML for the web, Python and Bash for automation and security tools, with Git and VS Code holding it all together.</em>
 
 </div>
 
@@ -85,13 +85,9 @@ const Abdul Ahad Ejaz = {
 <tr>
 <td width="50%" valign="top">
 
-### claude-cursor-tips-for-creatives
+### DevThread
 
-<em>✏️ Say this in your own words.</em>
-
-No terminal required.
-
-<em>✏️ Say this in your own words.</em>
+<em>A site I built with the help of Claude Code, taking it from idea to a live page.</em>
 
 <a href="https://github.com/gamerskeleton15?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
@@ -100,13 +96,9 @@ No terminal required.
 </td>
 <td width="50%" valign="top">
 
-### token-slayer
+### Habibizz Kitchen
 
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
+<em>A single-page landing site for a fast food shop, with all the shop info in one place and WhatsApp ordering.</em>
 
 <a href="https://github.com/gamerskeleton15?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
@@ -117,13 +109,9 @@ No terminal required.
 <tr>
 <td width="50%" valign="top">
 
-### qonnek
+### Phone Validator
 
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
+<em>A Python tool that cleans and validates phone numbers from CSV or Excel files, fully offline, using the phonenumbers library.</em>
 
 <a href="https://github.com/gamerskeleton15?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
@@ -132,13 +120,9 @@ No terminal required.
 </td>
 <td width="50%" valign="top">
 
-### STTH-buildathon
+### Wi-Fi Network Map
 
-<em>✏️ What you built and why it matters.</em>
-
-<em>✏️ What you built and why it matters.</em>
-
-<em>✏️ What you built and why it matters.</em>
+<em>A Bash project that scans the local network, collects each device's IP and MAC address, and builds a live map of the network.</em>
 
 <a href="https://github.com/gamerskeleton15?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
@@ -148,43 +132,24 @@ No terminal required.
 </tr>
 </table>
 
-<details>
-<summary><b><em>✏️ What you built and why it matters.</em></b></summary>
-
-<br/>
-
-**willow**
-
-<em>✏️ What you built and why it matters.</em>
-
-[Explore repository](https://github.com/gamerskeleton15?tab=repositories)
-
-**Wal-site**
-
-<em>✏️ What you built and why it matters.</em>
-
-[Explore repository](https://github.com/gamerskeleton15?tab=repositories)
-
-</details>
-
 ---
 
 ## 04. currently building
 
 <div align="center">
 
-### YAPPA
+### INSTAGRAM AI AUTOMATION
 
-<em>✏️ Say this in your own words.</em>
+<em>Connecting Instagram chats to an AI assistant using n8n and Instagram's official API.</em>
 
-<em>✏️ Say this in your own words.</em>
+<em>Replies get handled automatically, so nobody has to answer the same questions all day.</em>
 
 <img src="https://img.shields.io/badge/STATUS-BUILDING-A66CCD?style=for-the-badge&labelColor=07050C" alt="Building" />
 
 <br/><br/>
 
-<a href="https://heyyappa.com">
-<img src="https://img.shields.io/badge/MEET_YAPPA-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa website" />
+<a href="https://github.com/gamerskeleton15?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_MY_REPOS-C59BFF?style=for-the-badge&logoColor=07050C" alt="My repositories" />
 </a>
 
 </div>
@@ -228,17 +193,17 @@ No terminal required.
 
 ## 06. beyond github
 
-<em>✏️ Say this in your own words.</em>
+<em>I'm into gaming and retro emulators, and I like getting the most out of my own hardware.</em>
 
-<em>✏️ Say this in your own words.</em>
+<em>I make content for Instagram, from profile-picture edits to quote reels with subtitles.</em>
 
-<em>✏️ Say this in your own words.</em>
+<em>I practice cybersecurity in a home lab with Kali Linux and a deliberately vulnerable virtual machine.</em>
 
-<em>✏️ Say this in your own words.</em>
+<em>I'm building my path toward a career in cyber security, one course and one lab at a time.</em>
 
-<em>✏️ Say this in your own words.</em>
+<em>I like testing how much of my daily work Claude and other AI tools can automate.</em>
 
-<em>✏️ Say this in your own words.</em>
+<em>I'm always learning something new, usually by building it.</em>
 
 <div align="center">
 
@@ -260,8 +225,8 @@ No terminal required.
 
 ## 07. let's make something useful
 
-<em>✏️ Say this in your own words.</em>
-<em>✏️ Say this in your own words.</em>
+<em>Need a website, an automation or a security tool? Let's talk.</em>
+<em>Message me on Discord, Instagram or Facebook and tell me what you want to build.</em>
 
 <br/>
 
@@ -273,9 +238,9 @@ No terminal required.
 
 <br/><br/>
 
-<em>✏️ Say this in your own words.</em>
+<em>Thanks for stopping by.</em>
 
-<sub><em>✏️ Say this in your own words.</em> <!----> </sub>
+<sub><em>Open to freelance web projects and new things to learn.</em> <!----> </sub>
 
 <br/><br/>
 
